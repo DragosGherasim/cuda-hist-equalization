@@ -24,3 +24,7 @@ hist_cpu
 # IDE and OS files
 .vscode/
 .DS_Store
+
+# Intermediate results and logs
+results/
+*.csv
