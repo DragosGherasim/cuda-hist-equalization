@@ -1,0 +1,26 @@
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Large dataset and generated images
+data/
+*.pgm
+*.jpg
+*.jpeg
+*.png
+
+# Compiled binaries and object files
+hist_bench
+hist_cpu
+*.o
+*.out
+
+# NVIDIA Nsight profiling reports
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+
+# IDE and OS files
+.vscode/
+.DS_Store
